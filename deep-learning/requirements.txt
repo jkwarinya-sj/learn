@@ -1,0 +1,6 @@
+numpy
+matplotlib
+jupyter
+# Part 2부터
+# torch
+# torchvision
