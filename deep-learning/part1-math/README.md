@@ -21,6 +21,12 @@
 - **자료:** 3Blue1Brown *Essence of Linear Algebra* 1~4, 9편 · MML 2장 · d2l.ai 2.1–2.3절
 - **연습문제:** 반복문 없이 내적 구현, 코사인 유사도, 행렬곱 직접 구현, 배치 행렬곱 shape 맞히기, 쌍별 거리 행렬(브로드캐스팅)
 
+### 1.1b 보충 연습: axis와 브로드캐스팅 · [`01b_broadcasting_practice.ipynb`](01b_broadcasting_practice.ipynb)
+- **대상:** 1.1의 문제 5(쌍별 거리), 문제 6(표준화)이 어려웠다면
+- **배우는 것:** `axis`/`keepdims`로 행별·열별 계산, `None`으로 "모든 쌍" 계산, for문을 벡터화 코드로 옮기는 순서
+- **자료:** NumPy 공식 문서 *Broadcasting* · VanderPlas, *Python Data Science Handbook* 2장
+- **연습문제 12개:** 행별 평균 빼기, min-max 정규화, L2 정규화, 소프트맥스, shape 퀴즈, 덧셈표, 1차원 거리표, 맨해튼 거리, 코사인 유사도 행렬, 최근접 이웃, k-평균, 메모리 효율적인 거리 행렬
+
 ### 1.2 미분과 그래디언트 · [`02_calculus_gradient.ipynb`](02_calculus_gradient.ipynb)
 - **배우는 것:** 도함수, 수치 미분, 편미분과 그래디언트 벡터, 연쇄법칙, 행렬 미분의 shape 규칙
 - **자료:** 3Blue1Brown *Essence of Calculus* 1~4편 · MML 5장 · CS231n "Derivatives, Backpropagation, and Vectorization" 노트
