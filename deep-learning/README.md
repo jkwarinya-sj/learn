@@ -66,3 +66,5 @@ Part 3부터는 `pip install torch`가 필요합니다. Colab에는 기본 설�
 | 영상 | Andrej Karpathy, *Neural Networks: Zero to Hero* | Part 1, 3의 핵심 동반 영상 |
 | 영상 | 3Blue1Brown, *Neural Networks* 시리즈 | 직관 잡기 |
 | 강의 | Stanford CS231n (비전), CS224n (NLP), CS336 (LLM 밑바닥부터) | 강의 노트와 과제가 공개되어 있음 |
+
+commit test
